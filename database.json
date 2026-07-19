@@ -1,0 +1,245 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Tan Leather Trench",
+      "category": "Outerwear",
+      "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&q=80",
+      "description": "A timeless leather trench with a clean, tailored silhouette.",
+      "purchasePrice": 1200000,
+      "currentValue": 890000,
+      "color": "Camel",
+      "size": "L",
+      "brand": "Zara",
+      "season": [
+        "Autumn",
+        "Winter"
+      ],
+      "condition": "Good",
+      "isFavorite": true,
+      "timesWorn": 4,
+      "lastWorn": "2026-07-10",
+      "addedDate": "2026-07-17",
+      "tags": [
+        "Formal",
+        "Chilly"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ivory Linen Shirt",
+      "category": "Tops",
+      "image": "https://images.unsplash.com/photo-1605763240000-7e93b172d754?auto=format&fit=crop&w=900&q=80",
+      "description": "Relaxed linen shirt with pearly buttons and a soft drape.",
+      "purchasePrice": 650000,
+      "currentValue": 520000,
+      "color": "Ivory",
+      "size": "M",
+      "brand": "COS",
+      "season": [
+        "Spring",
+        "Summer"
+      ],
+      "condition": "Good",
+      "isFavorite": true,
+      "timesWorn": 8,
+      "lastWorn": "2026-07-14",
+      "addedDate": "2026-07-12",
+      "tags": [
+        "Casual",
+        "Warm"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Pleated Midi Skirt",
+      "category": "Bottoms",
+      "image": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=900&q=80",
+      "description": "Flowing pleated midi skirt made for effortless movement.",
+      "purchasePrice": 780000,
+      "currentValue": 600000,
+      "color": "Espresso",
+      "size": "S",
+      "brand": "Uniqlo",
+      "season": [
+        "Spring",
+        "Autumn"
+      ],
+      "condition": "Good",
+      "isFavorite": false,
+      "timesWorn": 5,
+      "lastWorn": "2026-07-02",
+      "addedDate": "2026-07-08",
+      "tags": [
+        "Formal",
+        "Breezy"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Silk Evening Dress",
+      "category": "Dresses",
+      "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
+      "description": "Minimal silk slip dress for evenings and special occasions.",
+      "purchasePrice": 2100000,
+      "currentValue": 1750000,
+      "color": "Black",
+      "size": "M",
+      "brand": "Massimo Dutti",
+      "season": [
+        "Summer",
+        "Autumn"
+      ],
+      "condition": "New",
+      "isFavorite": true,
+      "timesWorn": 2,
+      "lastWorn": "2026-06-21",
+      "addedDate": "2026-07-15",
+      "tags": [
+        "Evening",
+        "Formal"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Suede Loafers",
+      "category": "Shoes",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=80",
+      "description": "Classic suede loafers with a softly structured profile.",
+      "purchasePrice": 1450000,
+      "currentValue": 980000,
+      "color": "Chestnut",
+      "size": "39",
+      "brand": "Clarks",
+      "season": [
+        "Spring",
+        "Autumn"
+      ],
+      "condition": "Worn",
+      "isFavorite": false,
+      "timesWorn": 14,
+      "lastWorn": "2026-07-11",
+      "addedDate": "2026-06-30",
+      "tags": [
+        "Work",
+        "Classic"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Woven Market Tote",
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "description": "Roomy woven tote with leather handles for everyday essentials.",
+      "purchasePrice": 920000,
+      "currentValue": 760000,
+      "color": "Natural",
+      "size": "One size",
+      "brand": "Mango",
+      "season": [
+        "Spring",
+        "Summer"
+      ],
+      "condition": "Good",
+      "isFavorite": false,
+      "timesWorn": 11,
+      "lastWorn": "2026-07-19",
+      "addedDate": "2026-07-16",
+      "tags": [
+        "Casual",
+        "Sunny"
+      ]
+    },
+    {
+      "name": "Áo phông",
+      "category": "Outerwear",
+      "description": "Mềm , sịn , mịn",
+      "color": "trắng",
+      "size": "XL",
+      "brand": "Nike",
+      "season": [
+        "Spring",
+        "Summer"
+      ],
+      "purchasePrice": 3000000,
+      "currentValue": 1500000,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800",
+      "condition": "Good",
+      "isFavorite": false,
+      "timesWorn": 2,
+      "lastWorn": "2026-07-19",
+      "tags": [
+        "Evening",
+        "Formal"
+      ],
+      "addedDate": "2026-07-19",
+      "id": 7
+    }
+  ],
+  "outfits": [
+    {
+      "id": 1,
+      "name": "Thanh lịch công sở",
+      "itemIds": [
+        1,
+        2,
+        5
+      ],
+      "plannedDate": "2026-07-21",
+      "occasion": "Đi làm",
+      "status": "planned"
+    },
+    {
+      "id": 2,
+      "name": "Dạo phố cuối tuần",
+      "itemIds": [
+        2,
+        3,
+        6
+      ],
+      "plannedDate": "2026-07-26",
+      "occasion": "Đi chơi",
+      "status": "planned"
+    },
+    {
+      "name": "Sự kiện",
+      "plannedDate": "2026-07-20",
+      "occasion": "Đi chơi",
+      "itemIds": [
+        1,
+        5,
+        6,
+        3
+      ],
+      "status": "planned",
+      "id": 3
+    }
+  ],
+  "calendar": [
+    {
+      "id": 1,
+      "date": "2026-07-21",
+      "outfitId": 1
+    },
+    {
+      "id": 2,
+      "date": "2026-07-26",
+      "outfitId": 2
+    },
+    {
+      "date": "2026-07-20",
+      "outfitId": 3,
+      "id": 3
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Olivia Nguyễn",
+      "email": "olivia@example.com",
+      "phone": "0901234567",
+      "bio": "Yêu phong cách tối giản và thời trang bền vững.",
+      "location": "Thành phố Hồ Chí Minh"
+    }
+  ]
+}
